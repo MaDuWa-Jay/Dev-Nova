@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090611">
+<meta name="description" content="Nova Music Player — your music, your universe. Explore features, app previews and developer contact information.">
+<title>Nova Music Player | Official Website</title>
+<style>
+:root{--bg:#090611;--panel:#130d22;--panel2:#1a1030;--purple:#9b5cff;--pink:#d36bff;--text:#f8f4ff;--muted:#b9adc9;--line:rgba(190,133,255,.2);}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% 5%,#31115a 0,transparent 32%),radial-gradient(ellipse at 0 45%,#1c1037 0,transparent 30%),var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}.wrap{width:min(1160px,calc(100% - 40px));margin:auto}
+nav{height:78px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);position:sticky;top:0;background:rgba(9,6,17,.82);backdrop-filter:blur(18px);z-index:10}
+.brand{font-weight:900;letter-spacing:.12em;font-size:15px}.brand span{color:var(--pink)}.navlinks{display:flex;gap:28px;color:var(--muted);font-size:13px}.navlinks a:hover{color:white}
+.pill{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:rgba(155,92,255,.1);border-radius:999px;padding:8px 13px;color:#e9d8ff;font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+.hero{padding:90px 0 78px;display:grid;grid-template-columns:1.05fr .95fr;gap:45px;align-items:center;min-height:610px}
+h1{font-size:clamp(42px,6vw,76px);line-height:1.02;letter-spacing:-.055em;margin:22px 0}h1 em{font-style:normal;background:linear-gradient(100deg,#fff,#c78cff 65%,#8e52ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{color:var(--muted);font-size:17px;max-width:560px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 19px;border-radius:12px;font-weight:750;font-size:14px;border:1px solid var(--line);transition:.2s}
+.btn.primary{background:linear-gradient(110deg,#8b45ef,#c45cff);color:white;box-shadow:0 12px 35px #8b45ef45;border:0}.btn:hover{transform:translateY(-2px);filter:brightness(1.12)}.btn.ghost{background:#ffffff08}
+.hero-art{position:relative;display:flex;justify-content:center}.hero-art:before{content:"";position:absolute;width:75%;height:75%;top:12%;border-radius:50%;background:#8e43ff55;filter:blur(80px)}
+.hero-art img{width:min(100%,390px);position:relative;border-radius:24px;border:1px solid #b77aff55;box-shadow:0 30px 90px #0009,0 0 50px #9a50ff25}
+section{padding:76px 0}.section-head{margin-bottom:30px}.eyebrow{color:#c38aff;font-size:12px;letter-spacing:.18em;text-transform:uppercase;font-weight:800}h2{font-size:clamp(30px,4vw,44px);letter-spacing:-.04em;line-height:1.1;margin:10px 0}.sub{color:var(--muted);max-width:650px}
+.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.feature{padding:23px;border-radius:18px;background:linear-gradient(145deg,#1a112b,#100b1b);border:1px solid var(--line);min-height:160px}.feature .ico{font-size:24px}.feature h3{margin:13px 0 5px;font-size:17px}.feature p{margin:0;color:var(--muted);font-size:13px}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.shot{background:#120c20;border:1px solid var(--line);border-radius:18px;padding:12px;overflow:hidden}.shot img{width:100%;height:360px;object-fit:contain;display:block;border-radius:11px;background:#080510}.shot span{display:block;padding:12px 4px 2px;font-weight:700;font-size:14px}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}.person{display:flex;gap:20px;align-items:center;padding:20px;background:linear-gradient(140deg,#1b122b,#100b1b);border:1px solid var(--line);border-radius:20px}.person img{width:112px;height:132px;object-fit:cover;border-radius:14px;border:1px solid #b77aff55}.person h3{margin:0 0 3px}.person p{margin:0;color:var(--muted);font-size:13px}.tag{color:#d8b4ff;font-size:11px;text-transform:uppercase;letter-spacing:.12em;font-weight:800}
+.contact{background:linear-gradient(130deg,#25103e,#130c20 70%);border:1px solid #a96bff45;border-radius:24px;padding:34px;display:flex;align-items:center;justify-content:space-between;gap:25px}.contact p{color:var(--muted);margin-bottom:0}.contact-links{display:flex;gap:10px;flex-wrap:wrap}
+footer{padding:30px 0;border-top:1px solid var(--line);color:#9689a8;font-size:12px}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+@media(max-width:800px){.hero{grid-template-columns:1fr;padding:65px 0 45px;text-align:center}.lead{margin:auto}.actions{justify-content:center}.hero-art img{width:min(78%,330px)}.feature-grid{grid-template-columns:repeat(2,1fr)}.gallery{grid-template-columns:repeat(2,1fr)}.about-grid{grid-template-columns:1fr}.contact{display:block;text-align:center}.contact-links{justify-content:center;margin-top:22px}}
+@media(max-width:540px){.wrap{width:min(100% - 28px,1160px)}nav{height:65px}.navlinks{gap:12px;font-size:11px}.navlinks a:nth-child(2){display:none}.brand{font-size:13px}.hero{padding-top:52px}.feature-grid,.gallery{grid-template-columns:1fr}.shot img{height:430px}.person{align-items:flex-start}.person img{width:88px;height:110px}section{padding:55px 0}.contact{padding:25px 18px}}
+</style>
+</head>
+<body>
+<nav><div class="wrap" style="display:flex;align-items:center;justify-content:space-between"><a class="brand" href="#">NOVA<span> MUSIC</span></a><div class="navlinks"><a href="#features">Features</a><a href="#screens">App Preview</a><a href="#team">Team</a><a href="#contact">Contact</a></div></div></nav>
+<main>
+<div class="wrap hero">
+<div><span class="pill">✦ Your music. Your universe.</span><h1>Feel every<br><em>beat.</em> Own it.</h1><p class="lead">A modern music experience built around your sound. Organize your collection, shape every detail and enjoy music with a beautifully crafted player.</p><div class="actions"><a class="btn primary" href="#screens">Explore the app <span>↗</span></a><a class="btn ghost" href="#contact">Contact developer</a></div></div>
+<div class="hero-art"><img src="assets/Nova Music Player Collection.webp" alt="Nova Music Player app collection preview"></div>
+</div>
+<section id="features"><div class="wrap"><div class="section-head"><div class="eyebrow">Built for your listening</div><h2>Everything in one rhythm.</h2><p class="sub">A focused set of tools to make your music library feel personal, powerful and easy to use.</p></div>
+<div class="feature-grid">
+<div class="feature"><div class="ico">♫</div><h3>Smart Music Library</h3><p>Browse and enjoy your audio collection in a clean, organized interface.</p></div>
+<div class="feature"><div class="ico">▣</div><h3>Folder Browser</h3><p>Find music through a dedicated folder view designed for quick access.</p></div>
+<div class="feature"><div class="ico">◉</div><h3>Equalizer</h3><p>Fine-tune your listening experience with adjustable sound controls.</p></div>
+<div class="feature"><div class="ico">✧</div><h3>Audio Visualizer</h3><p>Add a visual layer to your listening with an immersive music display.</p></div>
+<div class="feature"><div class="ico">☷</div><h3>Personal Settings</h3><p>Customize app preferences and make the player feel like yours.</p></div>
+<div class="feature"><div class="ico">▶</div><h3>Now Playing</h3><p>Keep playback controls and track information close at hand.</p></div>
+</div></div></section>
+<section id="screens"><div class="wrap"><div class="section-head"><div class="eyebrow">A closer look</div><h2>Designed around your music.</h2><p class="sub">Explore the Nova Music Player interface and its key screens.</p></div><div class="gallery">
+<div class="shot"><img src="assets/01_Home_4K.webp" alt="Nova Music home screen"><span>01 / Home</span></div>
+<div class="shot"><img src="assets/Neon Purple Music Folders Interface.webp" alt="Nova Music folder browser"><span>02 / Music folders</span></div>
+<div class="shot"><img src="assets/03_Settings_4K.webp" alt="Nova Music settings"><span>03 / Settings</span></div>
+<div class="shot"><img src="assets/04_Equalizer_4K.webp" alt="Nova Music equalizer"><span>04 / Equalizer</span></div>
+<div class="shot"><img src="assets/05_Visualizer_4K.webp" alt="Nova Music visualizer"><span>05 / Visualizer</span></div>
+<div class="shot"><img src="assets/06_Now_Playing_4K.webp" alt="Nova Music now playing"><span>06 / Now playing</span></div>
+</div></div></section>
+<section id="team"><div class="wrap"><div class="section-head"><div class="eyebrow">The people behind Nova</div><h2>Made with focus.</h2><p class="sub">Meet the people listed with this project.</p></div><div class="about-grid">
+<div class="person"><img src="assets/developer.webp" alt="Developer portrait"><div><div class="tag">Developer</div><h3>Nova Music Developer</h3><p>Building the app experience and its features.</p></div></div>
+<div class="person"><img src="assets/optimizer.webp" alt="Optimizer portrait"><div><div class="tag">Optimizer</div><h3>App Optimizer</h3><p>Focused on refinement and app optimization.</p></div></div>
+</div></div></section>
+<section id="contact"><div class="wrap"><div class="contact"><div><div class="eyebrow">Let's connect</div><h2>Need help or want to say hello?</h2><p>Reach out through WhatsApp or Telegram.</p></div><div class="contact-links"><a class="btn primary" href="https://wa.me/94751386697" target="_blank" rel="noopener">☏ WhatsApp</a><a class="btn ghost" href="https://t.me/deweni2" target="_blank" rel="noopener">➤ Telegram</a></div></div></div></section>
+</main>
+<footer><div class="wrap foot"><span>© <span id="year"></span> Nova Music Player. All rights reserved.</span><span>Designed for music lovers · Built with care</span></div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body></html>
